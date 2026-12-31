@@ -1,10 +1,8 @@
 # LNS computer previews
 
-Each animation shows three real Chromium screenshots captured during an ARM64 desktop trial. The browser opened the [Python documentation](https://docs.python.org/3/), followed the Tutorial link and opened the first chapter. Frames advance on a fixed timer for readability. They do not measure reaction time.
+These short recordings show disposable Linux desktops driving local Chromium demos. The pages use illustrative data. No live orders, reservations or account changes took place. GIF playback is for illustration and does not measure controller latency.
 
-The pages shown are from the [Python Software Foundation and contributors](https://docs.python.org/3/copyright.html). See the [Python documentation license](https://docs.python.org/3/license.html).
-
-| Computer | Preview |
+| Desktop | Recording |
 |---|---|
 | [benson](https://hub.lns.run/repositories/computers/benson) | [Animation](benson.gif) |
 | [deskdive](https://hub.lns.run/repositories/computers/deskdive) | [Animation](deskdive.gif) |
