@@ -1,6 +1,6 @@
 # LNS computer previews
 
-Recorded in Chromium on nine disposable ARM64 desktops. The recordings show scripted input on public project pages. Guest X11 tools handle pointer movement, selection and scrolling. Each controller follows links in its own browser. Playback is for illustration and does not measure latency.
+Recorded in Chromium on ten disposable ARM64 desktops. The recordings show scripted input on public project pages. Guest X11 tools handle pointer movement, selection and scrolling. Each controller follows links in its own browser. Playback is for illustration and does not measure latency.
 
 [![Freefall selects its headline and opens Use Cases](freefall.gif)](https://hub.lns.run/repositories/computers/freefall)
 
@@ -98,3 +98,14 @@ Select the repository description and explore issues and pull requests on [Skypr
 
 </details>
 
+
+### [Live](https://hub.lns.run/repositories/computers/live)
+
+Select the title and open the available versions of Freefall on LNS Hub.
+
+<details>
+<summary>Play the Live recording</summary>
+
+[![Live opens the Freefall tags](live.gif)](live.gif)
+
+</details>
