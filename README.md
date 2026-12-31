@@ -6,7 +6,7 @@ These short recordings show disposable Linux desktops driving local Chromium dem
 |---|---|
 | [benson](https://hub.lns.run/repositories/computers/benson) | [Animation](benson.gif) |
 | [deskdive](https://hub.lns.run/repositories/computers/deskdive) | [Animation](deskdive.gif) |
-| [desktop](https://hub.lns.run/repositories/computers/desktop) | [Animation](desktop.gif) |
+| [x11-base](https://hub.lns.run/repositories/computers/x11-base) | [Animation](desktop.gif) |
 | [freefall](https://hub.lns.run/repositories/computers/freefall) | [Animation](freefall.gif) |
 | [qwendive](https://hub.lns.run/repositories/computers/qwendive) | [Animation](qwendive.gif) |
 | [skypro](https://hub.lns.run/repositories/computers/skypro) | [Animation](skypro.gif) |
